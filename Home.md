@@ -19,9 +19,6 @@ the site.
 | **Contact** | scratchwiki@outlook.com |
 | **Licence** | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 
-> **Status note:** the maintenance system and admin tool described below are on the
-> `szu-intranet-link` branch and are **not merged into `main` yet**, so they are not
-> live. Delete this note once they are.
 
 ---
 
